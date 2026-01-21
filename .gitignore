@@ -1,0 +1,220 @@
+# TypeScript Full-Stack Course - .gitignore
+
+# ============================================
+# USER WORKSPACE (learner's work)
+# ============================================
+# Learners should commit their own work, but
+# we don't want their practice code in the course repo
+your-work/*
+!your-work/README.md
+
+# ============================================
+# NODE.JS / NPM
+# ============================================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# ============================================
+# TYPESCRIPT / BUILD OUTPUTS
+# ============================================
+dist/
+build/
+*.tsbuildinfo
+*.js.map
+
+# ============================================
+# ENVIRONMENT VARIABLES (IMPORTANT!)
+# ============================================
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.env.*.local
+*.env
+
+# ============================================
+# LOGS
+# ============================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# ============================================
+# OPERATING SYSTEM FILES
+# ============================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+# Linux
+*~
+.directory
+.Trash-*
+.nfs*
+
+# ============================================
+# IDE / EDITOR FILES
+# ============================================
+# VSCode
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+.history/
+
+# JetBrains IDEs (WebStorm, IntelliJ, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*~
+.*.swp
+.*.swo
+
+# Emacs
+*~
+\#*\#
+/.emacs.desktop
+/.emacs.desktop.lock
+*.elc
+auto-save-list
+tramp
+.\#*
+
+# ============================================
+# TESTING & COVERAGE
+# ============================================
+coverage/
+*.lcov
+.nyc_output
+.cache
+.eslintcache
+
+# ============================================
+# DATABASES
+# ============================================
+*.sqlite
+*.sqlite3
+*.db
+
+# PostgreSQL
+*.dump
+*.sql.gz
+
+# ============================================
+# TEMPORARY / CACHE FILES
+# ============================================
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.old
+
+# ============================================
+# SECRETS & CREDENTIALS (CRITICAL!)
+# ============================================
+# Never commit secrets!
+secrets/
+credentials/
+*.pem
+*.key
+*.cert
+*.p12
+*.pfx
+serviceAccountKey.json
+firebase-adminsdk*.json
+
+# API Keys
+*api-key*
+*apikey*
+*api_key*
+
+# ============================================
+# COURSE-SPECIFIC
+# ============================================
+# Don't track learner progress state
+.course-state.json
+progress.json
+
+# Don't track personal notes
+personal-notes.md
+my-notes.md
+scratch.md
+
+# ============================================
+# ARCHIVES
+# ============================================
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ============================================
+# DOCUMENTATION BUILDS
+# ============================================
+docs/_build/
+site/
+
+# ============================================
+# MISC
+# ============================================
+.turbo
+.next/
+.nuxt/
+.output/
+.vercel

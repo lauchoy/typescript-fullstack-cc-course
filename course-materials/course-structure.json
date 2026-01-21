@@ -1,0 +1,130 @@
+{
+  "courseName": "TypeScript Full-Stack Development with Real-Time Features",
+  "version": "1.0.0",
+  "modules": [
+    {
+      "id": "1.1",
+      "title": "Project Setup and TypeScript Configuration",
+      "slashCommand": "/start-1-1",
+      "scriptPath": "lesson-modules/1.1-project-setup/CLAUDE.md",
+      "referencePath": "lesson-modules/1.1-project-setup/REFERENCE_GUIDE.md",
+      "estimatedTime": "15 minutes",
+      "difficulty": "beginner",
+      "dependencies": []
+    },
+    {
+      "id": "1.2",
+      "title": "Monorepo Organization Best Practices",
+      "slashCommand": "/start-1-2",
+      "scriptPath": "lesson-modules/1.2-monorepo-structure/CLAUDE.md",
+      "referencePath": "lesson-modules/1.2-monorepo-structure/REFERENCE_GUIDE.md",
+      "estimatedTime": "12 minutes",
+      "difficulty": "beginner",
+      "dependencies": ["1.1"]
+    },
+    {
+      "id": "1.3",
+      "title": "Express Server with TypeScript",
+      "slashCommand": "/start-1-3",
+      "scriptPath": "lesson-modules/1.3-express-server/CLAUDE.md",
+      "referencePath": "lesson-modules/1.3-express-server/REFERENCE_GUIDE.md",
+      "estimatedTime": "18 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["1.2"]
+    },
+    {
+      "id": "1.4",
+      "title": "Database Schema Design with Prisma",
+      "slashCommand": "/start-1-4",
+      "scriptPath": "lesson-modules/1.4-database-schema/CLAUDE.md",
+      "referencePath": "lesson-modules/1.4-database-schema/REFERENCE_GUIDE.md",
+      "estimatedTime": "20 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["1.3"]
+    },
+    {
+      "id": "1.5",
+      "title": "Building REST API with Validation",
+      "slashCommand": "/start-1-5",
+      "scriptPath": "lesson-modules/1.5-rest-api/CLAUDE.md",
+      "referencePath": "lesson-modules/1.5-rest-api/REFERENCE_GUIDE.md",
+      "estimatedTime": "18 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["1.4"]
+    },
+    {
+      "id": "1.6",
+      "title": "Centralized Error Handling and Logging",
+      "slashCommand": "/start-1-6",
+      "scriptPath": "lesson-modules/1.6-error-handling/CLAUDE.md",
+      "referencePath": "lesson-modules/1.6-error-handling/REFERENCE_GUIDE.md",
+      "estimatedTime": "15 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["1.5"]
+    },
+    {
+      "id": "2.1",
+      "title": "JWT Authentication System",
+      "slashCommand": "/start-2-1",
+      "scriptPath": "lesson-modules/2.1-jwt-authentication/CLAUDE.md",
+      "referencePath": "lesson-modules/2.1-jwt-authentication/REFERENCE_GUIDE.md",
+      "estimatedTime": "20 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["1.6"]
+    },
+    {
+      "id": "2.2",
+      "title": "Authentication Middleware",
+      "slashCommand": "/start-2-2",
+      "scriptPath": "lesson-modules/2.2-auth-middleware/CLAUDE.md",
+      "referencePath": "lesson-modules/2.2-auth-middleware/REFERENCE_GUIDE.md",
+      "estimatedTime": "15 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["2.1"]
+    },
+    {
+      "id": "2.3",
+      "title": "Role-Based Access Control",
+      "slashCommand": "/start-2-3",
+      "scriptPath": "lesson-modules/2.3-authorization/CLAUDE.md",
+      "referencePath": "lesson-modules/2.3-authorization/REFERENCE_GUIDE.md",
+      "estimatedTime": "18 minutes",
+      "difficulty": "advanced",
+      "dependencies": ["2.2"]
+    },
+    {
+      "id": "2.4",
+      "title": "Advanced Query Patterns",
+      "slashCommand": "/start-2-4",
+      "scriptPath": "lesson-modules/2.4-advanced-queries/CLAUDE.md",
+      "referencePath": "lesson-modules/2.4-advanced-queries/REFERENCE_GUIDE.md",
+      "estimatedTime": "15 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["2.3"]
+    },
+    {
+      "id": "2.5",
+      "title": "WebSocket Real-Time Communication",
+      "slashCommand": "/start-2-5",
+      "scriptPath": "lesson-modules/2.5-websocket-setup/CLAUDE.md",
+      "referencePath": "lesson-modules/2.5-websocket-setup/REFERENCE_GUIDE.md",
+      "estimatedTime": "20 minutes",
+      "difficulty": "advanced",
+      "dependencies": ["2.4"]
+    },
+    {
+      "id": "2.6",
+      "title": "Backend Testing with Jest",
+      "slashCommand": "/start-2-6",
+      "scriptPath": "lesson-modules/2.6-testing-backend/CLAUDE.md",
+      "referencePath": "lesson-modules/2.6-testing-backend/REFERENCE_GUIDE.md",
+      "estimatedTime": "18 minutes",
+      "difficulty": "intermediate",
+      "dependencies": ["2.5"]
+    }
+  ],
+  "completionCriteria": {
+    "requiredModules": ["1.1", "1.2", "1.3", "1.4", "1.5", "1.6", "2.1", "2.2", "2.3", "2.4", "2.5", "2.6"],
+    "minimumPassRate": 0.7
+  }
+}
